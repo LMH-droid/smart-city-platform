@@ -1,0 +1,7 @@
+com\zhao\report\entity\CitizenReport.class
+com\zhao\report\controller\ReportController$ReportRequest.class
+com\zhao\report\ReportServiceApplication.class
+com\zhao\report\dao\CitizenReportRepository.class
+com\zhao\report\exception\GlobalExceptionHandler.class
+com\zhao\report\config\CorsConfig.class
+com\zhao\report\controller\ReportController.class

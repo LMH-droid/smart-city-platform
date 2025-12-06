@@ -1,0 +1,5 @@
+com\zhao\data\service\DataFetcher.class
+com\zhao\data\config\CorsConfig.class
+com\zhao\data\DataServiceApplication.class
+com\zhao\data\controller\DataController.class
+com\zhao\data\entity\AirQualityData.class

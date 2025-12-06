@@ -1,0 +1,6 @@
+com\zhao\ai\controller\AIController$AnalyzeRequest.class
+com\zhao\ai\service\AIAnalyzer.class
+com\zhao\ai\controller\AIController.class
+com\zhao\ai\util\DepartmentConstants.class
+com\zhao\ai\AiServiceApplication.class
+com\zhao\ai\config\CorsConfig.class

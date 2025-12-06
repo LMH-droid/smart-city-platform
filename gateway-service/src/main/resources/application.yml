@@ -1,0 +1,33 @@
+server:
+  port: 8081  # 避免与Python冲突
+
+spring:
+  application:
+    name: gateway-service
+  cloud:
+    gateway:
+      routes:
+        # 1. API路由（精确匹配）
+        - id: user-service
+          uri: http://localhost:8000  # 注意：user-service在8000端口
+          predicates:
+            - Path=/api/users/**
+        - id: report-service
+          uri: http://localhost:8002
+          predicates:
+            - Path=/api/reports/**
+        - id: ai-service
+          uri: http://localhost:8003
+          predicates:
+            - Path=/api/ai/**
+        - id: data-service
+          uri: http://localhost:8004
+          predicates:
+            - Path=/api/data/**
+
+        # 2. 前端静态资源路由（由前端服务器处理，不通过网关）
+        # 删除frontend-all路由，前端直接访问HTML文件
+
+logging:
+  level:
+    org.springframework.cloud.gateway: DEBUG
